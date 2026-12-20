@@ -397,147 +397,34 @@ minimalist-cafe-analysis/
 
 The data files, charts, and analysis notebook will be added as the project progresses.
 
-# 7. Approach: Six Steps of Data Analytics
 
-This project follows the Six Steps of the Data Analysis Process.
+## Data Analysis Workflow
 
-## Step 1: Asking the Questions
+The following flowchart illustrates the six steps used to evaluate the feasibility of investing in a minimalist café shop.
 
-The initial research questions include:
+```mermaid
+flowchart TD
+    A([Start: Minimalist Café Business Analysis])
+    B[1. Asking the Questions<br/>Define business problems and objectives]
+    C[2. Getting the Data<br/>Survey 100 people and research market costs]
+    D[3. Investigating the Data<br/>Examine customer preferences and market information]
+    E[4. Preparing the Data<br/>Clean, organize and validate datasets]
+    F[5. Analyzing the Data<br/>Customer analysis and financial calculations]
+    G[6. Presenting the Results<br/>Charts, revenue, expenses and profitability]
+    H{Is the Business Feasible?}
+    I([Yes: Consider Investing])
+    J([No: Review Business Strategy])
 
-- Do young people prefer minimalist café designs?
-- What drinks are most popular among customers?
-- How much are customers willing to spend per visit?
-- How frequently do young people visit cafés?
-- What facilities attract customers?
-- How much investment is required to open a café?
-- How much revenue could the café generate monthly?
-- Is investing in a minimalist café profitable?
-
-The purpose of this step is to define the business problem and identify the information needed to make an investment decision.
-
-## Step 2: Getting the Data
-
-**Primary Data Collection**
-
-- Conduct a survey with 100 people aged 18–30.
-- Ask customers about their favorite drinks.
-- Investigate preferences for minimalist café designs.
-- Ask how frequently they visit cafés.
-- Collect information about preferred spending ranges.
-- Identify facilities that attract customers.
-
-**Secondary Data Collection**
-
-- Research existing cafés in Phnom Penh.
-- Compare competitor drink prices.
-- Collect rental price information.
-- Research coffee machines and furniture prices.
-- Investigate ingredient and supply costs.
-- Research employee salaries and operating expenses.
-
-## Step 3: Investigating the Data
-
-Four major areas will be investigated.
-
-**Customer Analysis**
-
-- Examine customer age distribution.
-- Identify popular drinks.
-- Investigate customer spending habits.
-- Analyze café visiting frequency.
-
-**Market Analysis**
-
-- Evaluate the demand for minimalist cafés.
-- Identify potential customer groups.
-- Understand customer expectations.
-
-**Competitor Analysis**
-
-- Identify existing cafés in the target area.
-- Compare menu prices and drink varieties.
-- Compare interior designs and facilities.
-- Examine competitor strengths and weaknesses.
-
-**Cost Analysis**
-
-- Examine rental prices.
-- Research equipment and furniture costs.
-- Estimate ingredient expenses.
-- Investigate salaries and utility costs.
-
-## Step 4: Preparing the Data
-
-Collected information will be organized into structured datasets.
-
-**Customer Survey Data**
-
-- Remove duplicate responses.
-- Check incomplete survey submissions.
-- Correct inconsistent answers.
-- Organize responses into categories.
-
-**Financial Data**
-
-- Organize startup investment costs.
-- Separate fixed and variable expenses.
-- Standardize financial values using USD.
-- Check calculations and missing information.
-
-The prepared data will be used for customer analysis and financial calculations.
-
-## Step 5: Analyzing the Data
-
-The analysis will focus on:
-
-**Customer Preference Analysis**
-
-Identify popular drinks, preferred café designs, and attractive facilities.
-
-**Customer Spending Analysis**
-
-Calculate average customer spending and identify suitable drink price ranges.
-
-**Market Analysis**
-
-Evaluate potential demand and identify the main target customers.
-
-**Competitor Analysis**
-
-Compare existing cafés based on pricing, products, design, and facilities.
-
-**Financial Analysis**
-
-Calculate initial investment, monthly expenses, and expected revenue.
-
-**Profitability Analysis**
-
-Estimate monthly operating profit under different customer demand scenarios.
-
-**Break-Even Analysis**
-
-Determine the minimum number of drinks or transactions required to cover operating costs.
-
-**Investment Analysis**
-
-Estimate the time required to recover the initial investment.
-
-## Step 6: Presenting the Results
-
-The findings will be presented using:
-
-- Customer survey tables.
-- Favorite drink charts.
-- Café design preference visualizations.
-- Customer spending analysis.
-- Startup investment breakdown.
-- Monthly operating expense charts.
-- Revenue and profit projections.
-- Break-even calculations.
-- Investment payback analysis.
-
-These results will help determine whether investing in a minimalist café shop is a suitable business opportunity.
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H -->|Yes| I
+    H -->|No| J
+```
 
 # 8. Business Conclusion
 
