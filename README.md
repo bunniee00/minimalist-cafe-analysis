@@ -398,32 +398,73 @@ minimalist-cafe-analysis/
 The data files, charts, and analysis notebook will be added as the project progresses.
 
 
-## Data Analysis Workflow
+## 4. Visualizations and Financial Results
 
-The following flowchart illustrates the six steps used to evaluate the feasibility of investing in a minimalist café shop.
+**Important:** All figures below are illustrative planning assumptions created for this assignment. They are not verified Phnom Penh supplier quotations, actual survey results, or guaranteed business outcomes. Replace them with researched local prices and actual survey findings before making an investment decision.
 
-```mermaid
-flowchart TD
-    A([Start: Minimalist Café Business Analysis])
-    B[1. Asking the Questions<br/>Define business problems and objectives]
-    C[2. Getting the Data<br/>Survey 100 people and research market costs]
-    D[3. Investigating the Data<br/>Examine customer preferences and market information]
-    E[4. Preparing the Data<br/>Clean, organize and validate datasets]
-    F[5. Analyzing the Data<br/>Customer analysis and financial calculations]
-    G[6. Presenting the Results<br/>Charts, revenue, expenses and profitability]
-    H{Is the Business Feasible?}
-    I([Yes: Consider Investing])
-    J([No: Review Business Strategy])
+### 4.1 Estimated Startup Investment
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-    G --> H
-    H -->|Yes| I
-    H -->|No| J
+The illustrative startup budget is **$7,000**.
+
+| Startup item | Estimated cost (USD) |
+|---|---:|
+| Rental deposit & advance | $1,000 |\n| Renovation & interior | $1,500 |\n| Coffee machine | $1,200 |\n| Grinder | $250 |\n| Refrigerator | $300 |\n| Furniture | $800 |\n| Blender & small equipment | $250 |\n| POS / payment setup | $150 |\n| Signboard & branding | $200 |\n| Cups & utensils | $250 |\n| Initial ingredients | $300 |\n| Registration allowance | $100 |\n| Working capital reserve | $700 |\n| **Total** | **$7,000** |
+
+![Estimated startup investment breakdown](Charts/startup_investment.png)
+
+### 4.2 Illustrative Monthly Fixed Operating Expenses
+
+| Expense | Monthly estimate (USD) |
+|---|---:|
+| Rent | $500 |\n| Staff salaries | $600 |\n| Electricity & water | $120 |\n| Internet | $20 |\n| Marketing | $50 |\n| Maintenance & misc. | $60 |\n| **Total fixed expenses** | **$1,350** |
+
+![Illustrative monthly fixed operating expenses](Charts/monthly_fixed_expenses.png)
+
+### 4.3 Revenue and Profit Assumptions
+
+For this example, the model assumes:
+- Average customer transaction: **$2.50**
+- Variable cost per customer transaction: **$0.90**
+- Contribution per transaction: **$1.60**
+- Operating days per month: **30 days**
+
+| Scenario | Customers/day | Monthly revenue | Total monthly expenses | Operating profit |
+|---|---:|---:|---:|---:|
+| Low | 30 | $2,250 | $2,160 | $90 |\n| Moderate | 50 | $3,750 | $2,700 | $1,050 |\n| High | 80 | $6,000 | $3,510 | $2,490 |\n
+Revenue = Customers per day × Operating days × Average transaction
+
+Total expenses = Fixed expenses + (Monthly customers × Variable cost per customer)
+
+Operating profit = Revenue − Total expenses
+
+![Illustrative monthly revenue versus expenses](Charts/revenue_vs_expenses.png)
+
+### 4.4 Monthly Operating Profit
+
+The chart illustrates a business's **illustrative monthly operating profit (in USD)** under different customer demand scenarios.
+
+![Illustrative monthly operating profit](Charts/monthly_operating_profit.png)
+
+### 4.5 Break-Even Analysis
+
+Break-even transactions = Fixed monthly expenses ÷ Contribution per transaction
+
+Calculation: $1,350 ÷ $1.60 = **844 transactions per month**, or approximately **28.1 customers per day** over 30 operating days.
+
+![Illustrative café break-even analysis](Charts/break_even_analysis.png)
+
+### 4.6 Investment Payback Analysis
+
+Payback period = Initial investment ÷ Monthly operating profit
+
+| Scenario | Monthly operating profit | Illustrative payback |
+|---|---:|---:|
+| Low | $90 | 77.8 months |\n| Moderate | $1,050 | 6.7 months |\n| High | $2,490 | 2.8 months |\n
+Payback assumes the stated monthly operating profit is achieved consistently from the beginning. It excludes taxes, financing costs, depreciation, equipment replacement, and owner compensation. Actual recovery may take longer.
+
+![Illustrative investment payback period](Charts/investment_payback.png)
+
+
 ```
 
 # 8. Business Conclusion
